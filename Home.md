@@ -1,0 +1,1 @@
+To use these examples you'll need to have homebridge, homebridge-mqtt and mosquitto running.
